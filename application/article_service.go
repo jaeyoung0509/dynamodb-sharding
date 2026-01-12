@@ -71,7 +71,7 @@ func (s *ArticleService) GetArticleWithRecentComments(ctx context.Context, artic
 
 	if err := g.Wait(); err != nil {
 		close(ch)
-		return domain.Article{}, fmt.Errorf("%w: %v", ErrCommentsUnavailable, err)
+		return domain.Article{}, errors.Join(ErrCommentsUnavailable, err)
 	}
 	close(ch)
 
