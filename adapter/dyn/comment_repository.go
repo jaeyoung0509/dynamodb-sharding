@@ -47,7 +47,7 @@ func NewCommentRepo(ddb *dynamodb.Client, table string) *CommentRepository {
 
 var _ outbound.CommentRepository = (*CommentRepository)(nil)
 
-func (r *CommentRepository) ListRecentArticleShared(ctx context.Context, articleID uuid.UUID, shard int, limit int) ([]domain.Comment, error) {
+func (r *CommentRepository) ListRecentArticleByShard(ctx context.Context, articleID uuid.UUID, shard int, limit int) ([]domain.Comment, error) {
 	if limit <= 0 {
 		return []domain.Comment{}, nil
 	}

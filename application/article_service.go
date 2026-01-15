@@ -55,8 +55,9 @@ func (s *ArticleService) GetArticleWithRecentComments(ctx context.Context, artic
 	ch := make(chan part, s.shardCount)
 
 	for shard := 0; shard < s.shardCount; shard++ {
+		shard := shard
 		g.Go(func() error {
-			cs, err := s.comments.ListRecentArticleShared(gctx, articleID, shard, perShard)
+			cs, err := s.comments.ListRecentArticleByShard(gctx, articleID, shard, perShard)
 			if err != nil {
 				return fmt.Errorf("load comments shard=%d , %w", shard, err)
 			}

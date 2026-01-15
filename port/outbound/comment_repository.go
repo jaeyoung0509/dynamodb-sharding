@@ -8,7 +8,7 @@ import (
 )
 
 type CommentRepository interface {
-	ListRecentArticleShared(ctx context.Context, articleID uuid.UUID, shard int, limit int) ([]domain.Comment, error)
+	ListRecentArticleByShard(ctx context.Context, articleID uuid.UUID, shard int, limit int) ([]domain.Comment, error)
 
-	Put(ctx context.Context, c domain.Comment, shared int) error
+	Put(ctx context.Context, c domain.Comment, shard int) error
 }
