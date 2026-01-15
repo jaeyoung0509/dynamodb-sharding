@@ -4,7 +4,7 @@ import (
 	"testing"
 
 	"github.com/google/uuid"
-	"github.com/jaeyoung0509/go-error-handlings/domain"
+	"github.com/jaeyoung0509/go-error-handlings/internal/domain"
 )
 
 func TestNewCommentItemKeys(t *testing.T) {

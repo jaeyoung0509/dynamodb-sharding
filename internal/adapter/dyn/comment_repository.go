@@ -9,8 +9,8 @@ import (
 	"github.com/aws/aws-sdk-go-v2/service/dynamodb"
 	"github.com/aws/aws-sdk-go-v2/service/dynamodb/types"
 	"github.com/google/uuid"
-	"github.com/jaeyoung0509/go-error-handlings/domain"
-	"github.com/jaeyoung0509/go-error-handlings/port/outbound"
+	"github.com/jaeyoung0509/go-error-handlings/internal/domain"
+	"github.com/jaeyoung0509/go-error-handlings/internal/port/outbound"
 )
 
 const (

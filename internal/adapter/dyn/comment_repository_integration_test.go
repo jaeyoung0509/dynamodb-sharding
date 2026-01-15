@@ -14,7 +14,7 @@ import (
 	"github.com/aws/aws-sdk-go-v2/credentials"
 	"github.com/aws/aws-sdk-go-v2/service/dynamodb"
 	"github.com/google/uuid"
-	"github.com/jaeyoung0509/go-error-handlings/domain"
+	"github.com/jaeyoung0509/go-error-handlings/internal/domain"
 	"github.com/jaeyoung0509/go-error-handlings/internal/testutil"
 )
 

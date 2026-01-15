@@ -12,10 +12,10 @@ import (
 	"github.com/aws/aws-sdk-go-v2/credentials"
 	"github.com/aws/aws-sdk-go-v2/service/dynamodb"
 	"github.com/google/uuid"
-	"github.com/jaeyoung0509/go-error-handlings/adapter/dyn"
-	"github.com/jaeyoung0509/go-error-handlings/application"
-	"github.com/jaeyoung0509/go-error-handlings/port/inbound"
-	"github.com/jaeyoung0509/go-error-handlings/port/outbound"
+	"github.com/jaeyoung0509/go-error-handlings/internal/adapter/dyn"
+	"github.com/jaeyoung0509/go-error-handlings/internal/application"
+	"github.com/jaeyoung0509/go-error-handlings/internal/port/inbound"
+	"github.com/jaeyoung0509/go-error-handlings/internal/port/outbound"
 )
 
 func main() {

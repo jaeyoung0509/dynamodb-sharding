@@ -9,9 +9,9 @@ import (
 	"time"
 
 	"github.com/google/uuid"
-	"github.com/jaeyoung0509/go-error-handlings/domain"
-	"github.com/jaeyoung0509/go-error-handlings/port/inbound"
-	"github.com/jaeyoung0509/go-error-handlings/port/outbound"
+	"github.com/jaeyoung0509/go-error-handlings/internal/domain"
+	"github.com/jaeyoung0509/go-error-handlings/internal/port/inbound"
+	"github.com/jaeyoung0509/go-error-handlings/internal/port/outbound"
 	"golang.org/x/sync/errgroup"
 )
 

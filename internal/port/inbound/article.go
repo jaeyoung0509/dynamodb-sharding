@@ -4,7 +4,7 @@ import (
 	"context"
 
 	"github.com/google/uuid"
-	"github.com/jaeyoung0509/go-error-handlings/domain"
+	"github.com/jaeyoung0509/go-error-handlings/internal/domain"
 )
 
 type ArticleUsecase interface {
